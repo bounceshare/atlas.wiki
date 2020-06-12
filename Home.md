@@ -28,3 +28,12 @@ Have a table storing some PostGIS info? Now you can easily visualise them on the
 ```
  
 ![GeoJSON rendered on Atlas](https://upload.bounce.bike/images/c1218a90-7a5c-488c-9799-4ae16c8e5754)
+
+## Screenshots 
+
+![Screenshot1](https://upload.bounce.bike/images/fc8731de-52e0-49bc-937d-24861f7e7eea)
+
+![Screenshot2](https://upload.bounce.bike/images/25ca396e-e9c7-418b-80e7-4a25adc5cde4)
+
+You can find more info from [here](https://github.com/bounceshare/atlas/wiki)
+
