@@ -1,6 +1,3 @@
-# Atlas
-An OpenSource Internal Admin-Panel Framework
-
 ## Features
 ● Map Controls - Markers, Fences, Circles & Paths
 
