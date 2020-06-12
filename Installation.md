@@ -17,6 +17,7 @@ Update the appropriate fields in config.ini and keep it in your working director
 ```yaml
 redis.host=<redis host>
 redis.port=<redis port>
+auth.enabled=true
 googleauth.domain=<your domain on which SSO is supposed to happen like bounceshare.com>
 tileserver.url=<tile server url>
 tileserver.id=<tile server id>
