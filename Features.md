@@ -1,4 +1,4 @@
-## Features
+
 ● Map Controls - Markers, Fences, Circles & Paths
 
 ● GeoJSON Support
