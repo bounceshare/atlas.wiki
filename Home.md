@@ -26,5 +26,5 @@ Have a table storing some PostGIS info? Now you can easily visualise them on the
   }
 }
 ```
-
-![GeoJSON rendered on Atlas](https://upload.bounce.bike/images/a1cfd6e2-aa93-41e8-8f35-96774db8c5d1)
+ 
+![GeoJSON rendered on Atlas](https://upload.bounce.bike/images/c1218a90-7a5c-488c-9799-4ae16c8e5754)
