@@ -35,5 +35,3 @@ Have a table storing some PostGIS info? Now you can easily visualise them on the
 
 ![Screenshot2](https://upload.bounce.bike/images/25ca396e-e9c7-418b-80e7-4a25adc5cde4)
 
-You can find more info from [here](https://github.com/bounceshare/atlas/wiki)
-
